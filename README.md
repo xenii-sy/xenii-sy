@@ -1,16 +1,19 @@
-## Hi there 👋
+# Привет! Меня зовут Ксения
 
-<!--
-**xenii-sy/xenii-sy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Backend-разработчик / Инженер-программист
 
-Here are some ideas to get you started:
+Я специализируюсь на разработке на **C++** и **Python**, с опытом в системном программировании и администрировании **Linux**. Прохожу практическое обучение в **Школе 21 (S21)**, где реализовала множество командных и индивидуальных проектов. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Технологический стек
+*   **Языки:** C, C++, Python, Java, JavaScript, Bash, SQL
+*   **ОС & Инфраструктура:** Linux (Astra Linux), Docker, Git, Make/CMake
+*   **Базы данных:** PostgreSQL, MySQL
+*   **Прочее:** Алгоритмы и структуры данных, ООП, сетевое программирование, многопоточность
+
+## Ключевые проекты
+| Проект | Описание | Стек |
+|--------|----------|------|
+| **Системная модель системы управления для многоядерного процессора (..)** | Моделирование работы архитектуры памяти и системных шин для специализированного процессора | Python |
+
+## Контакты
+*   **Email:** xenii.sy@gmail.com
